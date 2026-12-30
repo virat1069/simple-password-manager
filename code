@@ -1,0 +1,13 @@
+#!/bin/bash
+
+read -p "what would you like to save password for" app
+read -p "enter your username(if any) " username
+read -p "enter gmail/phone number" id
+read -s  -p "enter your password" pass
+
+echo "         " >> passwords.txt
+echo "app name : $app" >> passwords.txt
+echo "username : $username" >> passwords.txt
+echo "login id : $id" >> passwords.txt
+echo "password : $pass " >> passwords.txt
+echo "        "  >> passwords.txt
